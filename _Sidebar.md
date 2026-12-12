@@ -1,0 +1,12 @@
+### SelPop Wiki
+
+- [Home](Home)
+- [Setup and Build](Setup-and-Build)
+- [Architecture](Architecture)
+- [Usage and FAQ](Usage-and-FAQ)
+
+---
+
+**Links**
+- [Repository (`main` branch)](https://github.com/sumoward/selpop/tree/main)
+- [sumoward Learning Lab](https://sumoward.github.io)
