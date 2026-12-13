@@ -12,6 +12,8 @@ Part of Brian Ward's open learning lab at **[sumoward.github.io](https://sumowar
 - **[Architecture](Architecture)** — Content script Shadow DOM bar, local decoders/detectors, declarative pipeline engine, MV3 service worker, and Mermaid diagram
 - **[Usage and FAQ](Usage-and-FAQ)** — Built-in pattern decoders, custom URL/pipeline/BYOK actions, YAML/JSON import-export, site muting, and permissions
 
+- **[AI & Agent Lessons Learned](AI-Lessons-Learned)** — CSP-safe declarative pipelines without eval, smart local pattern detectors, and BYOK key isolation
+
 ## What Was Explored Here
 
 - Smart pattern detection (`src/core/detectors.ts`, `decoders.ts`) for JWTs, Base64/Base64URL, URL encoding, Unix timestamps, timezones, units, JSON, and ticket IDs
